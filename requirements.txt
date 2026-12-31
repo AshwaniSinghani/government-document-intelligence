@@ -1,0 +1,10 @@
+﻿requests
+pandas
+beautifulsoup4
+selenium
+SQLAlchemy
+psycopg[binary]
+python-dotenv
+pypdf
+streamlit
+pydantic
