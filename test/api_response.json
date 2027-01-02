@@ -1,0 +1,62 @@
+[
+  {
+    "State": "Odisha",
+    "District": "Sambalpur",
+    "Market": "Sahaspur APMC",
+    "Commodity": "Pumpkin",
+    "Variety": "Other",
+    "Grade": "Local",
+    "Arrival_Date": "26/12/2026",
+    "Min_x0020_Price": 700.0,
+    "Max_x0020_Price": 720.0,
+    "Modal_x0020_Price": 710.0
+  },
+  {
+    "State": "Keralam",
+    "District": "Kozhikode(Calicut)",
+    "Market": "Mukkom Market",
+    "Commodity": "Banana - Green",
+    "Variety": "Banana - Green",
+    "Grade": "FAQ",
+    "Arrival_Date": "26/12/2026",
+    "Min_x0020_Price": 4400.0,
+    "Max_x0020_Price": 4600.0,
+    "Modal_x0020_Price": 4500.0
+  },
+  {
+    "State": "Keralam",
+    "District": "Kozhikode(Calicut)",
+    "Market": "Mukkom Market",
+    "Commodity": "Bhindi(Ladies Finger)",
+    "Variety": "Bhindi",
+    "Grade": "FAQ",
+    "Arrival_Date": "26/12/2026",
+    "Min_x0020_Price": 4200.0,
+    "Max_x0020_Price": 4500.0,
+    "Modal_x0020_Price": 4400.0
+  },
+  {
+    "State": "Keralam",
+    "District": "Kozhikode(Calicut)",
+    "Market": "Mukkom Market",
+    "Commodity": "Bottle gourd",
+    "Variety": "Bottle Gourd",
+    "Grade": "FAQ",
+    "Arrival_Date": "26/12/2026",
+    "Min_x0020_Price": 2800.0,
+    "Max_x0020_Price": 3200.0,
+    "Modal_x0020_Price": 3000.0
+  },
+  {
+    "State": "Keralam",
+    "District": "Kozhikode(Calicut)",
+    "Market": "Mukkom Market",
+    "Commodity": "Onion",
+    "Variety": "Onion",
+    "Grade": "FAQ",
+    "Arrival_Date": "26/12/2026",
+    "Min_x0020_Price": 5200.0,
+    "Max_x0020_Price": 5500.0,
+    "Modal_x0020_Price": 5300.0
+  }
+]

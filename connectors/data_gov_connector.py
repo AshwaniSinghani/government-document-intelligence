@@ -43,6 +43,7 @@ class DataGovConnector(BaseConnector):
         )
         adapter = HTTPAdapter(max_retries=retry_strategy)
         self.session.mount("https://", adapter)
+        self.session.mount("http://", adapter)
 
     def fetch_records(self, limit: int = 10, offset: int = 0) -> List[Dict[str, Any]]:
         params = {
@@ -66,6 +67,16 @@ class DataGovConnector(BaseConnector):
             return self._load_fallback_csv(limit=limit, offset=offset)
 
     def _load_fallback_csv(self, limit: int, offset: int) -> List[Dict[str, Any]]:
+
+        if not self.fallback_csv:
+            raise FileNotFoundError("API failed and no fallback CSV path was configured.")
+
+        if not self.fallback_csv.exists():
+            raise FileNotFoundError(
+                f"Fallback CSV not found at {self.fallback_csv.resolve()}. "
+                "Check that the file exists or pass a valid path."
+            )
+         
         if self.fallback_csv and self.fallback_csv.exists():
             df = pd.read_csv(self.fallback_csv)
             sliced = df.iloc[offset : offset + limit].fillna("")

@@ -10,8 +10,7 @@ def test_connection():
     with engine.begin() as conn:
         # 1. Insert a sample source record
         conn.execute(
-            text("""government-document-intelligence root folde
-                INSERT INTO sources (source_name, source_type, base_url, license_info)
+            text("""INSERT INTO sources (source_name, source_type, base_url, license_info)
                 VALUES (:name, :type, :url, :license)
                 ON CONFLICT DO NOTHING;
             """),
